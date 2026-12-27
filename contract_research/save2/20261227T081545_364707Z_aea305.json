@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "capture_id": "20261227T081545_364707Z_aea305",
+  "captured_at_utc": "2026-12-27T08:15:45.367182+00:00",
+  "save_slot": 2,
+  "saved_game_date": "1999-06-30",
+  "process_id": 18780,
+  "module_name": "cm9798-game.exe",
+  "module_base": 140702084890624,
+  "module_base_hex": "0x7ff7c1ca0000",
+  "image_size": 38543360,
+  "pe_timestamp": 1520090724,
+  "player_id": 2168,
+  "player_name": "Karl Taylor",
+  "weekly_wage": 200.0,
+  "expiry": "2000-06",
+  "flags": {
+    "win_bonus": false,
+    "goal_bonus": false,
+    "promotion_bonus": true,
+    "domestic_trophy_bonus": false,
+    "european_trophy_bonus": false,
+    "big_club_release": true,
+    "relegation_release": false,
+    "non_promotion_release": false
+  },
+  "wage_address": 3166710009080,
+  "player_id_address": 3166709788858,
+  "logical_base": 3166682451968,
+  "wage_minus_player": "0x35c3e",
+  "wage_minus_module": -137535374881544,
+  "player_minus_module": -137535375101766,
+  "logical_base_minus_module": -137535402438656,
+  "static_selected_player_offset": "0x546444",
+  "static_selected_player_id": 2168,
+  "regions": {
+    "wage": {
+      "address": 3166710009080,
+      "hex_address": "0x2e14ea00cf8",
+      "region_base": 3166710005760,
+      "allocation_base": 3166682480640,
+      "region_size": 89939968,
+      "allocation_offset": 27528440,
+      "region_offset": 3320,
+      "state": 4096,
+      "protect": 4,
+      "type": 131072
+    },
+    "player_id": {
+      "address": 3166709788858,
+      "hex_address": "0x2e14e9cb0ba",
+      "region_base": 3166709788672,
+      "allocation_base": 3166682480640,
+      "region_size": 90157056,
+      "allocation_offset": 27308218,
+      "region_offset": 186,
+      "state": 4096,
+      "protect": 4,
+      "type": 131072
+    },
+    "logical_base": {
+      "address": 3166682451968,
+      "hex_address": "0x2e14cfb9000",
+      "region_base": 3166682451968,
+      "allocation_base": 0,
+      "region_size": 28672,
+      "allocation_offset": 3166682451968,
+      "region_offset": 0,
+      "state": 65536,
+      "protect": 1,
+      "type": 0
+    }
+  },
+  "pointer_candidates": {
+    "direct_count": 1,
+    "direct": [
+      {
+        "module_offset": 5563944,
+        "module_offset_hex": "0x54e628",
+        "dereference_offset": null,
+        "pointer_value": 3166682501184,
+        "pointer_hex": "0x2e14cfc5040",
+        "wage_displacement": 27507896,
+        "player_displacement": 27287674,
+        "logical_base_displacement": -49216,
+        "nearest_anchor": "allocation_base_0",
+        "nearest_anchor_displacement": -20544
+      }
+    ],
+    "two_level_count": 4,
+    "two_level": [
+      {
+        "module_offset": 5214248,
+        "module_offset_hex": "0x4f9028",
+        "dereference_offset": 0,
+        "pointer_value": 3166682501184,
+        "pointer_hex": "0x2e14cfc5040",
+        "wage_displacement": 27507896,
+        "player_displacement": 27287674,
+        "logical_base_displacement": -49216,
+        "nearest_anchor": "allocation_base_0",
+        "nearest_anchor_displacement": -20544
+      },
+      {
+        "module_offset": 5222336,
+        "module_offset_hex": "0x4fafc0",
+        "dereference_offset": 24,
+        "pointer_value": 3166682501184,
+        "pointer_hex": "0x2e14cfc5040",
+        "wage_displacement": 27507896,
+        "player_displacement": 27287674,
+        "logical_base_displacement": -49216,
+        "nearest_anchor": "allocation_base_0",
+        "nearest_anchor_displacement": -20544
+      },
+      {
+        "module_offset": 5325648,
+        "module_offset_hex": "0x514350",
+        "dereference_offset": 0,
+        "pointer_value": 3166682501184,
+        "pointer_hex": "0x2e14cfc5040",
+        "wage_displacement": 27507896,
+        "player_displacement": 27287674,
+        "logical_base_displacement": -49216,
+        "nearest_anchor": "allocation_base_0",
+        "nearest_anchor_displacement": -20544
+      },
+      {
+        "module_offset": 5325904,
+        "module_offset_hex": "0x514450",
+        "dereference_offset": 24,
+        "pointer_value": 3166682501184,
+        "pointer_hex": "0x2e14cfc5040",
+        "wage_displacement": 27507896,
+        "player_displacement": 27287674,
+        "logical_base_displacement": -49216,
+        "nearest_anchor": "allocation_base_0",
+        "nearest_anchor_displacement": -20544
+      }
+    ],
+    "root_addresses_considered": 6995,
+    "readable_roots_encountered": 2049,
+    "roots_probed": 2048,
+    "probe_bytes_per_root": 256,
+    "root_probe_limit": 2048,
+    "candidate_output_limit": 200,
+    "scope": "8-byte aligned pointers in readable main executable image; bounded two-level scan"
+  },
+  "limitations": [
+    "Relative offsets need comparison across independent process restarts.",
+    "Pointer candidates are not verified chains. Missing candidates do not prove independent allocation.",
+    "Only aligned 64-bit module pointers and bounded second-level probes considered.",
+    "No raw memory or other process contents exported."
+  ],
+  "label": "before_restart"
+}
