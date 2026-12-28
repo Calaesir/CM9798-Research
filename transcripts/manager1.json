@@ -984,7 +984,7 @@
       "id": "d9ee00a8-8e35-467a-842b-fae6cd547074:0:user",
       "role": "user",
       "text": "Game data updated. Review all new scouting, transfer, fixture, match and contract data. Determine the current situation, infer any required intervention and issue your next instructions. Request clarification only if necessary.",
-      "html": "<div class=\"flex flex-col items-end gap-1\"><div class=\"relative w-full min-w-0 text-size-chat leading-relaxed\"><div class=\"\" data-search-result-target=\"\"><div><div class=\"sKoZIQBg text-size-chat whitespace-pre-wrap\" dir=\"auto\">Game data updated. Review all new scouting, transfer, fixture, match and contract data. Determine the current situation, infer any required intervention and issue your next instructions. Request clarification only if necessary.</div></div></div></div></div>"
+      "html": "<div class=\"flex flex-col items-end gap-1\"><div class=\"relative w-full min-w-0 text-size-chat leading-relaxed\"><div class=\"\" data-search-result-target=\"\"><div><div class=\"sKoZIQBg text-size-chat whitespace-pre-wrap\" dir=\"auto\" data-thread-reading-passage=\"\">Game data updated. Review all new scouting, transfer, fixture, match and contract data. Determine the current situation, infer any required intervention and issue your next instructions. Request clarification only if necessary.</div></div></div></div></div>"
     }
   ]
 }
