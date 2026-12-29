@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "session_id": "20261229T001720_872475Z_eb2455",
+  "pid": 14096,
+  "addresses": [
+    "0x1ecc40950e6",
+    "0x1ecc418d350",
+    "0x1ecc418d394",
+    "0x1ecc418da40"
+  ],
+  "expected_player_id": null,
+  "event": "injury_news",
+  "radius": 1024,
+  "label": "closed",
+  "captured_at_utc": "2026-12-29T00:21:40.366392+00:00",
+  "candidates": [
+    {
+      "address": "0x1ecc40950e6",
+      "player_id_u16": 65535,
+      "context_file": "context_1.bin",
+      "allocation_base": "0x1ecc2680000",
+      "allocation_offset": 27349222,
+      "region_base": "0x1ecc4095000",
+      "region_size": 90157056,
+      "context_start": "0x1ecc4095000",
+      "address_offset_in_context": 230,
+      "bytes_requested": 1256,
+      "bytes_read": 1256,
+      "sha256": "4ac7420ca9c3f832ada06f65207b735ae48d7ad8b1618f22c9a34d301d9b5e14"
+    },
+    {
+      "address": "0x1ecc418d350",
+      "player_id_u16": 58172,
+      "context_file": "context_2.bin",
+      "allocation_base": "0x1ecc2680000",
+      "allocation_offset": 28365648,
+      "region_base": "0x1ecc418d000",
+      "region_size": 89141248,
+      "context_start": "0x1ecc418d000",
+      "address_offset_in_context": 848,
+      "bytes_requested": 1874,
+      "bytes_read": 1874,
+      "sha256": "1c11e68ef928e4ee4cc2a5b91de83a1a91b87b9a541319f51fc3cdf5a755c887"
+    },
+    {
+      "address": "0x1ecc418d394",
+      "player_id_u16": 4999,
+      "context_file": "context_3.bin",
+      "allocation_base": "0x1ecc2680000",
+      "allocation_offset": 28365716,
+      "region_base": "0x1ecc418d000",
+      "region_size": 89141248,
+      "context_start": "0x1ecc418d000",
+      "address_offset_in_context": 916,
+      "bytes_requested": 1942,
+      "bytes_read": 1942,
+      "sha256": "356ea300477e2c1c5df3bf5b0cb4de4a6a742000de8dc0df20e01c8e7cbcdf5a"
+    },
+    {
+      "address": "0x1ecc418da40",
+      "player_id_u16": 7941,
+      "context_file": "context_4.bin",
+      "allocation_base": "0x1ecc2680000",
+      "allocation_offset": 28367424,
+      "region_base": "0x1ecc418d000",
+      "region_size": 89141248,
+      "context_start": "0x1ecc418d640",
+      "address_offset_in_context": 1024,
+      "bytes_requested": 2050,
+      "bytes_read": 2050,
+      "sha256": "ba368c182cf9badea07bc54e67a273a70d02fff4c9ade162cb9afca0bc410673"
+    }
+  ]
+}
