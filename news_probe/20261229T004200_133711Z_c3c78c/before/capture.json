@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "session_id": "20261229T004200_133711Z_c3c78c",
+  "pid": 22680,
+  "heading_address": "0x25d0edf6a10",
+  "label": "before",
+  "captured_at_utc": "2026-12-29T00:42:00.133711+00:00",
+  "module_base": "0x7ff647e40000",
+  "selected": {
+    "heading": "John Young Appointed",
+    "message": "The Torquay United directors have appointed John Young as the new manager. As a result, Brechin City now require a new manager.",
+    "heading_location": {
+      "address": "0x25d0edf6a10",
+      "module_relative_offset": -138097040070128,
+      "region_base": "0x25d0edf6000",
+      "region_offset": 2576,
+      "allocation_base": "0x25d0d2f0000",
+      "allocation_offset": 28338704,
+      "region_size": 89141248
+    },
+    "message_location": {
+      "address": "0x25d0edf6628",
+      "module_relative_offset": -138097040071128,
+      "region_base": "0x25d0edf6000",
+      "region_offset": 1576,
+      "allocation_base": "0x25d0d2f0000",
+      "allocation_offset": 28337704,
+      "region_size": 89141248
+    },
+    "heading_minus_message": 1000,
+    "context_prefix_bytes": 96,
+    "heading_offset_in_context": 1096,
+    "context_sha256": "bd05e4f7de7f248b682fb0b454ba2641ab5ff3576470787698dbdb8b546770dc",
+    "u16_20_bytes_before_message": 38821
+  },
+  "candidates": [
+    {
+      "heading": "John Young Appointed",
+      "message": "The Torquay United directors have appointed John Young as the new manager. As a result, Brechin City now require a new manager.",
+      "heading_location": {
+        "address": "0x25d0edf6a10",
+        "module_relative_offset": -138097040070128,
+        "region_base": "0x25d0edf6000",
+        "region_offset": 2576,
+        "allocation_base": "0x25d0d2f0000",
+        "allocation_offset": 28338704,
+        "region_size": 89141248
+      },
+      "message_location": {
+        "address": "0x25d0edf6628",
+        "module_relative_offset": -138097040071128,
+        "region_base": "0x25d0edf6000",
+        "region_offset": 1576,
+        "allocation_base": "0x25d0d2f0000",
+        "allocation_offset": 28337704,
+        "region_size": 89141248
+      },
+      "heading_minus_message": 1000,
+      "context_prefix_bytes": 96,
+      "heading_offset_in_context": 1096,
+      "context_sha256": "498a8426ec59b03e52e941f9c8f4d9c39b3cdd28c84a0af01c99274df2b5f9ec",
+      "u16_20_bytes_before_message": 38821
+    }
+  ],
+  "research_only": true
+}
