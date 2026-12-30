@@ -2886,7 +2886,7 @@
       "id": "08aabcef-d704-4941-a589-fd3461435b21:0:user",
       "role": "user",
       "text": "new info",
-      "html": "<div class=\"flex flex-col items-end gap-1\"><div class=\"relative w-full min-w-0 text-size-chat leading-relaxed\"><div class=\"\" data-search-result-target=\"\"><div><div class=\"sKoZIQBg text-size-chat whitespace-pre-wrap\" dir=\"auto\" data-thread-reading-passage=\"\">new info</div></div></div></div></div>"
+      "html": "<div class=\"flex flex-col items-end gap-1\"><div class=\"relative w-full min-w-0 text-size-chat leading-relaxed\"><div class=\"\" data-search-result-target=\"\"><div><div class=\"sKoZIQBg text-size-chat whitespace-pre-wrap\" dir=\"auto\">new info</div></div></div></div></div>"
     },
     {
       "id": "08aabcef-d704-4941-a589-fd3461435b21:2:assistant",
