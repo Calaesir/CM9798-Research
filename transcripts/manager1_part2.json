@@ -1,6 +1,6 @@
 {
   "conversation_id": "6b34b942-9828-83eb-8d98-7553184983f2",
-  "message_count": 22,
+  "message_count": 23,
   "messages": [
     {
       "id": "c151b1c2-987f-430e-bdf7-e34203fc7b90:0:user",
@@ -133,6 +133,12 @@
       "role": "assistant",
       "text": "DR-243 — 25 March 1998\n\nLee Norfolk — Wimbledon, £825k: REFUSE.\n\nConfirm refusal despite the big-club clause.\n\nTo reduce unnecessary prompts, automatically refuse any further offers of £825k or less for Norfolk, including subsequent clause warnings. Report higher offers or any player-initiated departure.",
       "html": "<div class=\"group flex min-w-0 flex-col\" data-response-annotation-conversation=\"6b34b942-9828-83eb-8d98-7553184983f2\" data-chatgpt-selection-conversation-id=\"6b34b942-9828-83eb-8d98-7553184983f2\" data-response-annotation-target=\"245b35d4-c06e-4b1b-8545-dbcdca31abd8\" data-chatgpt-selection-message-id=\"245b35d4-c06e-4b1b-8545-dbcdca31abd8\"><span hidden=\"\"></span><div data-selected-text-overlay-target=\"_r_q6_\" dir=\"auto\" data-markdown-text-style=\"assistant-message\" class=\"rZKhxa00 [&amp;&gt;*:first-child]:mt-0 [&amp;&gt;*:last-child]:mb-0 [&amp;&gt;*:last-child]:mb-0 [&amp;&gt;ol:first-child]:mt-0 [&amp;&gt;ul:first-child]:mt-0 U8Pjn_KT\" style=\"--markdown-link-color: currentColor;\"><div class=\"my-4 first:mt-0 last:mb-0 empty:hidden\" data-dil-source-message-id=\"245b35d4-c06e-4b1b-8545-dbcdca31abd8\" data-chatgpt-copy-reference=\"0\" data-markdown-copy=\"contents\"><div class=\"[--entity-prose-inset:0px]\"><div hidden=\"\"></div><div class=\"relative TFj9W2Xc ojZscXXx\" data-theme=\"dark\" style=\"--puik-portal-zoom: 1;\"><div dir=\"auto\" class=\"RT35wFHW otVsrF7c AjfclYZP\" data-dil-response=\"\" data-d-direction=\"col\" data-dil-message-id=\"245b35d4-c06e-4b1b-8545-dbcdca31abd8\"><p class=\"SwA1_1eB wEP0HBFZ Ju7RC64B\" data-d-text-flow=\"\" data-d-component=\"text\"><span class=\"SwA1_1eB wEP0HBFZ\" data-d-text-flow=\"\" data-d-component=\"text\" data-d-default-strong=\"\" data-d-inline=\"\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\" style=\"--d-stream-ink: rgb(237, 237, 237);\"><strong class=\"mpQUCnzl\">DR-243 — 25 March 1998</strong></span></span></p><p class=\"SwA1_1eB wEP0HBFZ Ju7RC64B\" data-d-text-flow=\"\" data-d-component=\"text\"><span class=\"SwA1_1eB wEP0HBFZ\" data-d-text-flow=\"\" data-d-component=\"text\" data-d-default-strong=\"\" data-d-inline=\"\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\" style=\"--d-stream-ink: rgb(237, 237, 237);\"><strong class=\"mpQUCnzl\">Lee Norfolk — Wimbledon, £825k: REFUSE.</strong></span></span></p><p class=\"SwA1_1eB wEP0HBFZ Ju7RC64B\" data-d-text-flow=\"\" data-d-component=\"text\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\" style=\"--d-stream-ink: rgb(237, 237, 237);\">Confirm refusal despite the big-club clause.</span></p><p class=\"SwA1_1eB wEP0HBFZ Ju7RC64B\" data-d-text-flow=\"\" data-d-component=\"text\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\" style=\"--d-stream-ink: rgb(237, 237, 237);\">To reduce unnecessary prompts, automatically refuse any further offers of £825k or less for Norfolk, including subsequent clause warnings. Report higher offers or any player-initiated departure.</span></p></div></div></div><div class=\"contents\"></div></div></div></div>"
+    },
+    {
+      "id": "bb9533cd-a823-431f-bede-e093caa7e556:0:user",
+      "role": "user",
+      "text": "new info",
+      "html": "<div class=\"flex flex-col items-end gap-1\"><div class=\"relative w-full min-w-0 text-size-chat leading-relaxed\"><div class=\"\" data-search-result-target=\"\"><div><div class=\"sKoZIQBg text-size-chat whitespace-pre-wrap\" dir=\"auto\">new info</div></div></div></div></div>"
     }
   ]
 }
